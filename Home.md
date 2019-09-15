@@ -5,5 +5,9 @@ First Party:
 
 Planned Additions:
 Shadowrun 5e
+
 Mutants & Masterminds 3e
-Star Wars: Age of
+
+Star Wars: Age of Rebellion
+
+Star Wars: Force and Destiny
