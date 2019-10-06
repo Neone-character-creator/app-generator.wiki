@@ -6,8 +6,8 @@ First Party:
 ***
 Planned Additions:
 
-* Shadowrun 5e
-* Mutants & Masterminds 3e
 * Star Wars: Age of Rebellion
 * Star Wars: Force and Destiny
+* Shadowrun 5e
+* Mutants & Masterminds 3e
 * L5R 5th Edition
